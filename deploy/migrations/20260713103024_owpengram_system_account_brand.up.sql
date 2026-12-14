@@ -4,5 +4,5 @@
 -- UPDATE; migration 0001 itself is never replayed on an already-migrated
 -- database.
 UPDATE public.users
-SET first_name = 'OwpenGram', username = 'owpengram', updated_at = now()
+SET first_name = 'TopGram', username = 'topgram', updated_at = now()
 WHERE id = 777000;
