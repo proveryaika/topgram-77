@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="media/readme/owpengram_splash.png" alt="OwpenGram" width="440">
+  <img src="media/readme/owpengram_splash.png" alt="TopGram" width="440">
 </p>
 
-# 🚀 OwpenGram Server
+# 🚀 TopGram Server
 
 **Your own private messaging server — self-hosted, protocol-compatible, fully yours.**
 
@@ -16,7 +16,7 @@ If you are looking for a **Telegram server**, **MTProto server**,
 Telegram-like chat server**, this repository is the server-side implementation
 to study, run, and improve.
 
-OwpenGram Server is an open-source, Telegram-compatible MTProto backend written
+TopGram Server is an open-source, Telegram-compatible MTProto backend written
 in Go. Run it on your own network for a private, closed setup, or on a VPS to
 be reachable anywhere in the world. Your data, your keys, your rules — no
 cloud, no lock-in, no censorship.
@@ -26,15 +26,15 @@ cloud, no lock-in, no censorship.
 > forward. The running server reports its version, the layers it accepts, and
 > its build in the admin panel sidebar.
 
-`OwpenGram Server` is independent and unofficial. It is not affiliated with, endorsed by,
+`TopGram Server` is independent and unofficial. It is not affiliated with, endorsed by,
 or sponsored by Telegram or the official Telegram team.
 
 ---
 
-## ✨ Why OwpenGram?
+## ✨ Why TopGram?
 
 - 🔒 **Private & self-hosted** — messages live on infrastructure you control.
-- 🧩 **Telegram-compatible** — works with the OwpenGram Android and Desktop clients.
+- 🧩 **Telegram-compatible** — works with the TopGram Android and Desktop clients.
 - 🌍 **Reachable anywhere** — host it globally, or keep it on your own network.
 - 🛡️ **Censorship-resistant** — no central authority can shut you down.
 - ⚙️ **Single binary** — one Go program prepares keys, runs migrations, serves
@@ -57,7 +57,7 @@ or sponsored by Telegram or the official Telegram team.
 - 🔑 Self-hosted "Log in with Telegram" (OpenID Connect) and passkey sign-in
 - 🌐 Message translation and AI-assisted compose
 - 📇 Contacts, dialogs sync, chat folders, public link landing pages
-- 🌐 **Built-in web client** — every server serves the OwpenGram web client at
+- 🌐 **Built-in web client** — every server serves the TopGram web client at
   its own address (the same port as MTProto), nothing extra to host
 - 🛡️ **Abuse protection** — content checks on every upload path, blocking of
   encrypted abuse uploads, and frozen accounts that cannot sign back in
@@ -101,9 +101,9 @@ server code, not hidden product-only features.
 
 ## 🚀 Want to see it first?
 
-You do not have to run a server to try OwpenGram. We keep a **public server
+You do not have to run a server to try TopGram. We keep a **public server
 live**, and it ships inside both clients as a ready-made entry — install a
-client, pick **OwpenGram** on the server-selection screen, sign in. Nothing to
+client, pick **TopGram** on the server-selection screen, sign in. Nothing to
 configure.
 
 Come back here when you want that server to be yours.
@@ -230,7 +230,7 @@ API layers: 225-233
 Build: 7ad68c3
 ```
 
-- **Version** — the OwpenGram server release line (`O10`).
+- **Version** — the TopGram server release line (`O10`).
 - **API layers** — every MTProto TL schema layer this binary can talk, read
   straight from the compatibility profiles rather than hardcoded.
 - **Build** — the short commit the binary was built from, stamped
@@ -433,7 +433,7 @@ the public routes to it with HTTPS.
 
 ## 📱 Connect a client
 
-Use the OwpenGram clients, which have a built-in **Add Server** option on the
+Use the TopGram clients, which have a built-in **Add Server** option on the
 server-selection screen at login — no source patching or custom build needed.
 They also ship with our public server already in that list, so a client is
 useful the moment it is installed, with or without a server of your own.
@@ -563,7 +563,7 @@ of new `NOT_IMPLEMENTED`, `Unhandled RPC`, `bad_msg`, panic, or internal errors.
 - 📢 Channel: [@owpengram](https://t.me/owpengram)
 - 💬 Chat: [Join the discussion](https://t.me/+sVB6Ymv70jEwNTAy)
 
-OwpenGram Server is an independent project with its own codebase and its own
+TopGram Server is an independent project with its own codebase and its own
 MTProto library, [owpengram-td](https://github.com/owpengram/owpengram-td)
 (built on [gotd/td](https://github.com/gotd/td)). It originally started from the
 open-source [gramsrv](https://github.com/iamxvbaba/gramsrv) project, which we
@@ -575,4 +575,4 @@ thank for the foundation.
 
 ---
 
-⭐ If OwpenGram is useful to you, a star on GitHub helps the project grow.
+⭐ If TopGram is useful to you, a star on GitHub helps the project grow.
