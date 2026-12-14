@@ -35,16 +35,16 @@ type Config struct {
 
 var (
 	defaultConfig = Config{
-		ProductName:     "OwpenGram",
-		ProductUsername: "owpengram",
-		DesktopAppName:  "OwpenGram Desktop",
-		AndroidAppName:  "OwpenGram Android",
-		IOSAppName:      "OwpenGram iOS",
-		MacOSAppName:    "OwpenGram macOS",
-		WebAAppName:     "OwpenGram Web A",
-		WebKAppName:     "OwpenGram Web K",
-		PremiumName:     "OwpenGram Premium",
-		StarsName:       "OwpenGram Stars",
+		ProductName:     "TopGram",
+		ProductUsername: "topgram",
+		DesktopAppName:  "TopGram Desktop",
+		AndroidAppName:  "TopGram Android",
+		IOSAppName:      "TopGram iOS",
+		MacOSAppName:    "TopGram macOS",
+		WebAAppName:     "TopGram Web A",
+		WebKAppName:     "TopGram Web K",
+		PremiumName:     "TopGram Premium",
+		StarsName:       "TopGram Stars",
 		PublicBaseURL:   links.DefaultDownloadURL,
 	}
 	configured atomic.Pointer[Config]
