@@ -34,7 +34,7 @@ or sponsored by Telegram or the official Telegram team.
 ## ✨ Why TopGram?
 
 - 🔒 **Private & self-hosted** — messages live on infrastructure you control.
-- 🧩 **Telegram-compatible** — works with the TopGram Android and Desktop clients.
+- 🧩 **Telegram-compatible** — works with compatible Desktop, Android, iOS, and Web clients configured for this server; native client builds are maintained separately.
 - 🌍 **Reachable anywhere** — host it globally, or keep it on your own network.
 - 🛡️ **Censorship-resistant** — no central authority can shut you down.
 - ⚙️ **Single binary** — one Go program prepares keys, runs migrations, serves
