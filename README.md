@@ -108,6 +108,8 @@ configure.
 
 Come back here when you want that server to be yours.
 
+For a deployment backed by the Supabase project `Gerna`, see [TopGram + Supabase setup](docs/deployment-supabase.md). The server still needs a separate VPS/container host for MTProto TCP and WebSocket traffic.
+
 ## ⚡ Quick Start
 
 **1. Clone the repository**
