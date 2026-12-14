@@ -1,0 +1,52 @@
+name: Go tests
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, topgram-branding-supabase]
+
+permissions:
+  contents: read
+
+jobs:
+  focused:
+    name: Branding and auth regression tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+      - name: Test branding and links
+        run: go test ./internal/branding ./internal/links ./cmd/telesrv
+      - name: Test default welcome branding
+        run: go test ./internal/domain -run 'TestServiceIdentityAndLoginMessageUseTopGramBrand|TestRenderWelcomeMessageTemplateSubstitutesServerName'
+      - name: Test auth welcome messages
+        run: go test ./internal/app/auth -run 'TestSignUpWritesOfficialLoginMessage|TestEmailSetupVerificationAuthorizesSignUpWithWelcomeMessageOnlyNoCodeEcho|TestSignInWritesWelcomeMessageOnEveryLogin|TestTwoFactorSignInDefersWelcomeMessageUntilPasswordCompletes'
+      - name: Test language-pack branding
+        run: go test ./internal/app/langpack -run 'TestServiceRebrandsEveryLanguagePackProjection'
+      - name: Test login notification branding
+        run: go test ./internal/rpc -run 'TestSignInServiceNotificationMatchesEnterpriseShape'
+      - name: Test public bot landing page branding
+        run: go test ./internal/web -run 'TestHandlerServesBotUsernameLandingPage'
+      - name: Test public app name default
+        run: go test ./internal/config -run 'TestLoadDefaultsAdvertiseIPToLoopback'
+
+  full-suite:
+    name: Full repository suite (diagnostic)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+      - name: Run all tests
+        run: go test ./... -timeout 20m

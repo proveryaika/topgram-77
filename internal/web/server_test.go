@@ -330,7 +330,7 @@ func TestHandlerServesBotUsernameLandingPage(t *testing.T) {
 		"http://127.0.0.1:2401/TetrisBot",
 		"owpg://127.0.0.1:2401/TetrisBot",
 		"Start Bot",
-		"Open OwpenGram to start a chat with this bot.",
+		"Open TopGram to start a chat with this bot.",
 		`property="og:title" content="Tetris Bot"`,
 		`property="al:android:url" content="owpg://127.0.0.1:2401/TetrisBot"`,
 	} {
